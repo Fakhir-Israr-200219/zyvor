@@ -2,6 +2,9 @@
 name = "rustorm"
 version = "0.1.0"
 edition = "2024"
+description = "Schema-driven ORM for Rust with zero boilerplate"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/FakhirIsrar/zyvor"
 
 [dependencies]
 sqlx = { version = "0.8", features = [
