@@ -1,6 +1,6 @@
 use std::fmt;
 
-/// Top-level error type for all RustORM operations
+/// Top-level error type for all Zyvor operations
 #[derive(Debug)]
 pub enum Error {
     /// Database-level error from SQLx

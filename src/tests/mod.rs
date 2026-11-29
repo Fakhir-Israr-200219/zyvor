@@ -1069,7 +1069,7 @@ fn many_to_many_relation_sql_works() {
 }
 #[tokio::test]
 async fn user_create_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1087,7 +1087,7 @@ async fn user_create_works() {
 }
 #[tokio::test]
 async fn user_create_with_null_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1098,7 +1098,7 @@ async fn user_create_with_null_works() {
 }
 #[tokio::test]
 async fn user_update_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1127,7 +1127,7 @@ async fn user_update_works() {
 
 #[tokio::test]
 async fn user_update_with_null_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1151,7 +1151,7 @@ async fn user_update_with_null_works() {
 }
 #[tokio::test]
 async fn user_delete_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1179,7 +1179,7 @@ async fn user_delete_works() {
 
 #[tokio::test]
 async fn user_create_many_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1492,7 +1492,7 @@ fn qualified_column_select_works() {
 }
 #[tokio::test]
 async fn query_all_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1506,7 +1506,7 @@ async fn query_all_works_with_transaction() {
 }
 #[tokio::test]
 async fn create_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1527,7 +1527,7 @@ async fn create_works_with_transaction() {
 }
 #[tokio::test]
 async fn update_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1549,7 +1549,7 @@ async fn update_works_with_transaction() {
 }
 #[tokio::test]
 async fn delete_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1572,7 +1572,7 @@ async fn delete_works_with_transaction() {
 }
 #[tokio::test]
 async fn update_many_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1603,7 +1603,7 @@ async fn update_many_works_with_transaction() {
 }
 #[tokio::test]
 async fn delete_many_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1628,7 +1628,7 @@ async fn delete_many_works_with_transaction() {
 }
 #[tokio::test]
 async fn create_many_works_with_transaction() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1755,7 +1755,7 @@ fn is_not_null_expression_compiles_without_bind() {
 }
 #[tokio::test]
 async fn user_create_many_with_null_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1782,7 +1782,7 @@ async fn user_create_many_with_null_works() {
 }
 #[tokio::test]
 async fn update_many_with_null_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1818,7 +1818,7 @@ async fn update_many_with_null_works() {
 }
 #[tokio::test]
 async fn user_create_many_with_mixed_null_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1849,7 +1849,7 @@ async fn user_create_many_with_mixed_null_works() {
 
 #[tokio::test]
 async fn update_many_with_mixed_null_works() {
-    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/rustorm")
+    let db = sqlx::PgPool::connect("postgres://postgres:admin@localhost/zyvor-orm")
         .await
         .unwrap();
 
@@ -1949,7 +1949,7 @@ async fn test_nested_with_loading() {
     use crate::query::builder::Query;
     use crate::tests::models::{TestPost, TestUser};
 
-    let db_url = "postgres://postgres:admin@localhost/rustorm";
+    let db_url = "postgres://postgres:admin@localhost/zyvor-orm";
 
     let pool = sqlx::PgPool::connect(db_url)
         .await
