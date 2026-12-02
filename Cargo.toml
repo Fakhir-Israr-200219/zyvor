@@ -1,10 +1,15 @@
 [package]
 name = "zyvor"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Schema-driven ORM for Rust with zero boilerplate"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/FakhirIsrar/zyvor"
+repository = "https://github.com/Fakhir-Israr-200219/zyvor"
+homepage = "https://fakhir-israr-200219.github.io/zyvor-doc/"
+documentation = "https://fakhir-israr-200219.github.io/zyvor-doc/"
+readme = "README.md"
+keywords = ["orm", "database", "postgres", "codegen", "schema"]
+categories = ["database", "development-tools"]
 
 [dependencies]
 sqlx = { version = "0.8", features = [
